@@ -1,4 +1,4 @@
-Argus
+# Argus
 
 **A lightweight, concurrent URL uptime & health monitor written in Go.**
 
